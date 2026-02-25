@@ -1,0 +1,4 @@
+interface:
+  display_name: "Divergent Thinking Skill"
+  short_description: "Force unconventional, high-leverage analysis workflows"
+  default_prompt: "Use $divergent-thinking-skill to reframe this problem and produce non-obvious, executable options."
