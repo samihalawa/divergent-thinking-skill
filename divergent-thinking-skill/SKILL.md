@@ -1,6 +1,6 @@
 ---
 name: divergent-thinking-skill
-description: Generate high-divergence, out-of-the-box analysis plans and prompts that counter anchoring, mode collapse, and context bias while staying practical. Use when requests ask for unconventional strategies, non-obvious options, radical reframing, MCP-assisted synthesis across prior messages/sources, or "think differently" outputs that still require executable next steps.
+description: Generate high-divergence, confrontational, or absurdist analysis plans and prompts (assumption reversal, contradiction fusion, absurd analogy, cross-industry theft, chaos/paradox/constraint-overload techniques) that counter anchoring, mode collapse, and context bias while delivering executable next steps. Use when requests ask for unconventional strategies, radical reframing, critique-first creativity, or non-obvious testable opportunities.
 ---
 
 # Divergent Thinking Skill
@@ -91,3 +91,12 @@ If no script usage is desired, manually follow the same structure and keep outpu
 
 1. `references/divergence-catalog.md`: terminology and reusable divergence methods.
 2. `references/mcp-tooling-patterns.md`: concrete MCP tool mapping for discovery, challenge, and validation.
+
+## Confrontational & Absurdist Modes (merged from critique-confrontational-creative-skill & creative-absurd-analysis)
+
+- **Confrontational 4-Lens Mode** (ingest the whole conversation without sanitizing contradictions; name and reject the weakest default interpretation and laziest answer):
+  1. *Assumption reversal* — flip explicit/hidden assumptions and force the inverted reality to hold.
+  2. *Contradiction fusion* — treat conflicting signals as simultaneously true and invent a hybrid mechanism.
+  3. *Absurd analogy* — explain the most boring metric/process with a bizarre unrelated analogy and extract one transferable principle.
+  4. *Cross-industry theft* — import a wild mechanism from a distant industry, then compress it into a `<5-day` low-friction test ending in one `insane but possible` opportunity sentence.
+- **Absurdist Prompt-Jolt Menu** (`single-lens`, `menu`, or `execution` mode): Chaos Injection (random word / broken telephone), Cognitive Compression (anti-learning override), Oblique Lateral Thinking (impossible constraint), Anti-Prompt & Paradox (explain-it-wrong), Constraint Overdose (SCAMPER / multi-format demand), Surreal Persona (product-god critic / unreliable narrator). Always include risk/failure modes.
